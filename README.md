@@ -37,15 +37,15 @@ Built as a university project and kept as the most complete thing I have shipped
 ## Project layout
 
 ```
-index.php          landing page and login
-librarian/         librarian dashboard
-LMS/               application pages and assets
-dbcon.php          database connection
- eb_lms.sql         database schema and seed data
+index.php           landing page and login
+librarian/          librarian dashboard
+LMS/                application pages and assets
+dbcon.php           database connection
+eb_lms.sql          database schema and seed data
 generatecaptcha.php captcha for the login form
-css/ js/ font/     front-end assets
-PPTs/              project presentation
-PROJECT REPORT/    written report
+css/ js/ font/      front-end assets
+PPTs/               project presentation
+PROJECT REPORT/     written report
 ```
 
 ## License
